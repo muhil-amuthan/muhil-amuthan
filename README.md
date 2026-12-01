@@ -74,6 +74,7 @@ I'm a pre-final-year **B.E. Electronics and Communication Engineering student** 
 |---|---|---|
 | 🌱 [**CarbonWise**](https://github.com/muhil-amuthan/CarbonWise) | Carbon intelligence platform with analytics and optimization | React, Spring Boot, Flutter |
 | 🏥 [**FedMed-AI**](https://github.com/muhil-amuthan/FedMed-AI) | Federated learning-based medical image analysis | Python, Deep Learning |
+| 🚀 [**Mavix**](https://mavix-muhi.vercel.app) | Full-stack social networking platform with user profiles, posts, interactions, and premium features | React, Node.js, Express, MongoDB, Firebase, Razorpay |
 | 🛡️ [**NetSentry-AI**](https://github.com/muhil-amuthan/NetSentry-AI) | AI-assisted network monitoring and threat analysis | Python, FastAPI |
 | 🌿 **Environmental Early Warning System** | IoT-based environmental monitoring and disaster detection for floods, forest fires and other hazards | ESP32, LoRa, GPS, TinyML |
 | 🦺 **PPE Compliance Monitoring System** | Smart worker safety monitoring with automated machine interlocking | ESP32, RFID, ESP-NOW |
