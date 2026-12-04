@@ -1,159 +1,115 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,100:0A66C2&height=160&section=header&text=Muhil%20Amuthan%20M&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Header banner" />
+<img src="https://raw.githubusercontent.com/muhil-amuthan/muhil-amuthan/main/assets/hero.svg" width="100%" alt="Muhil Amuthan — ECE + AI/ML Engineer"/>
 
-### `Code. Create. Innovate.`
+### Building at the intersection of electronics, intelligence and software.
 
-**AI/ML Engineer in the Making | Full-Stack Developer | ECE Engineer**
+**ECE Undergraduate · AI/ML Developer · Software Engineer**
 
-Building intelligent systems that connect **AI, Software & Hardware**.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=1000&color=00F5FF&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Building+Full-Stack+Applications;Developing+IoT+%26+Embedded+Systems;Solving+Problems+with+Java+%26+DSA;Turning+Ideas+into+Real-World+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=820&lines=Exploring+Machine+Learning+and+Deep+Learning;Building+AI-powered+real-world+applications;Connecting+ESP32%2C+IoT+and+Edge+AI;Developing+with+Python%2C+Java+and+FastAPI;Learning+by+building%2C+testing+and+shipping" alt="Animated introduction"/>
 
 <p>
-<a href="https://linkedin.com/in/muhil-amuthan-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://muhil-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-00F5FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
-<a href="https://leetcode.com/u/Muhil-Amuthan-M/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<a href="https://github.com/muhil-amuthan"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://muhil-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhil-amuthan-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/Muhil-Amuthan-M/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://github.com/muhil-amuthan"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=muhil-amuthan&label=Profile%20Views&color=00F5FF&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=muhil-amuthan&label=PROFILE+VIEWS&color=38BDF8&style=flat" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm a pre-final-year **B.E. Electronics and Communication Engineering student** with a Minor in Computer Science, passionate about combining software engineering, artificial intelligence, and electronics to solve real-world problems.
+I'm an Electronics and Communication Engineering undergraduate with a Minor in Computer Science. I enjoy building practical systems where **electronics, software engineering and AI/ML** work together.
 
-- 🤖 **AI/ML:** Machine Learning, Deep Learning, Model Development & Evaluation
-- 🌐 **Full Stack:** React, TypeScript, FastAPI, Spring Boot
-- ⚡ **IoT & Embedded:** ESP32, Arduino, Sensor-Based Systems, Edge AI
-- 💻 **Programming:** Java, Python, C, JavaScript, SQL
-- 🧠 **Problem Solving:** Data Structures and Algorithms using Java
-- 🏆 **Hackathons:** Exploring innovative engineering solutions through competitive projects
-- 🎯 **Career Goal:** AI/ML Engineering and Software Development opportunities
+- 🤖 **AI / ML:** Learning model development, evaluation, deep learning and applied AI.
+- ⚡ **ECE / Embedded:** ESP32, sensors, IoT systems, automation and Edge AI.
+- 💻 **Programming:** Python, Java, C, JavaScript and SQL.
+- 🌐 **Development:** FastAPI, Flask, React, Spring Boot and Firebase.
+- 🧠 **Problem solving:** Data Structures and Algorithms using Java.
+- 🎯 **Direction:** AI/ML engineering roles that value strong software and hardware fundamentals.
 
-> My goal is to build intelligent, scalable, and practical solutions at the intersection of AI, software, and hardware.
+> I believe in learning by building: understand the fundamentals, implement the idea, test it in the real world, and document what works.
 
----
+<img src="https://raw.githubusercontent.com/muhil-amuthan/muhil-amuthan/main/assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Tech Stack
+## Technical toolkit
 
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,js,ts,mysql" />
-</p>
+| Area | Technologies |
+|---|---|
+| Languages | Python · Java · C · JavaScript · TypeScript · SQL |
+| AI / ML | NumPy · Pandas · Matplotlib · Scikit-learn · TensorFlow fundamentals · PyTorch learning |
+| Backend | FastAPI · Flask · Spring Boot · Node.js |
+| Frontend | React · HTML · CSS · JavaScript · TypeScript |
+| Databases / Cloud | MySQL · PostgreSQL · MongoDB · Firebase · Neon |
+| Embedded / IoT | ESP32 · Arduino · Sensors · MQTT · LoRa fundamentals |
+| Tools | Git · GitHub · VS Code · Postman · Arduino IDE |
 
-### Frontend & Backend
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,fastapi,spring,flask,firebase" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,fastapi,spring,flask,mysql,postgres,mongodb,firebase,arduino,git,github,linux,vscode" alt="Technology icons"/>
 
-### AI / Machine Learning & Data
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn" />
-</p>
+<img src="https://raw.githubusercontent.com/muhil-amuthan/muhil-amuthan/main/assets/divider.svg" width="100%" alt=""/>
 
-### Embedded Systems & IoT
-<p>
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-</p>
+## Selected engineering projects
 
-### Development Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
+| Project | What it explores | Stack |
 |---|---|---|
-| 🌱 [**CarbonWise**](https://github.com/muhil-amuthan/CarbonWise) | Carbon intelligence platform with analytics and optimization | React, Spring Boot, Flutter |
-| 🏥 [**FedMed-AI**](https://github.com/muhil-amuthan/FedMed-AI) | Federated learning-based medical image analysis | Python, Deep Learning |
-| 🚀 [**Mavix**](https://mavix-muhi.vercel.app) | Full-stack social networking platform with user profiles, posts, interactions, and premium features | React, Node.js, Express, MongoDB, Firebase, Razorpay |
-| 🛡️ [**NetSentry-AI**](https://github.com/muhil-amuthan/NetSentry-AI) | AI-assisted network monitoring and threat analysis | Python, FastAPI |
-| 🌿 **Environmental Early Warning System** | IoT-based environmental monitoring and disaster detection for floods, forest fires and other hazards | ESP32, LoRa, GPS, TinyML |
-| 🦺 **PPE Compliance Monitoring System** | Smart worker safety monitoring with automated machine interlocking | ESP32, RFID, ESP-NOW |
-| 🎮 [**AI Game Coach**](https://github.com/muhil-amuthan/AI-Game-Coach) | AI-powered gaming assistance and coaching application | AI, Web Development |
-| 🌿 [**Plant Disease Detection**](https://github.com/muhil-amuthan/Plant-Disease-Detection-Using-Deep-Learning) | Detects plant diseases using leaf images | Python, Deep Learning |
-| 📈 [**Student CGPA Prediction**](https://github.com/muhil-amuthan/Student-CGPA-Prediction) | Predicts academic performance using ML | Python, Scikit-learn |
+| [CarbonWise](https://github.com/muhil-amuthan/CarbonWise) | Carbon intelligence, analytics and optimization across consumer and industrial use cases | Flutter · React · Spring Boot · PostgreSQL · ESP32 |
+| [NetSentry-AI](https://github.com/muhil-amuthan/NetSentry-AI) | AI-assisted network monitoring and alert analysis dashboard | Python · FastAPI |
+| [Mavix](https://github.com/muhil-amuthan/Mavix) | Full-stack social networking application with profiles, posts and interactions | React · Node.js · MongoDB · Firebase |
+| [AI Game Coach](https://github.com/muhil-amuthan/AI-Game-Coach) | AI-assisted gaming support and coaching experience | AI · Web development |
+| Environmental Early Warning System | Sensor-based environmental monitoring and early disaster detection | ESP32-S3 · LoRa · GPS · TinyML |
+| PPE Compliance & Machine Interlock | Worker safety monitoring using identification and wearable compliance signals | ESP32 · RFID · ESP-NOW |
 
-🔗 **Explore more:** [All My GitHub Repositories](https://github.com/muhil-amuthan?tab=repositories)
+More projects: [Explore all repositories →](https://github.com/muhil-amuthan?tab=repositories)
 
----
+<img src="https://raw.githubusercontent.com/muhil-amuthan/muhil-amuthan/main/assets/divider.svg" width="100%" alt=""/>
 
-## 💻 Data Structures & Algorithms
+## Engineering highlights
 
-<a href="https://github.com/muhil-amuthan/Leetcode-DSA-Java">
-<img src="https://img.shields.io/badge/DSA%20Repository-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</a>
+- 🏅 **Hackathons:** Internal Hackathon 2026 — Rank 7.
+- 🧩 **Problem solving:** 125+ LeetCode problems solved; Java is my primary DSA language.
+- 📚 **Learning:** NPTEL Analog Circuits, AWS GenAI Fundamentals, Infosys Deep Learning & GenAI, Cisco IoT and other technical learning programs.
+- 🔬 **Project experience:** AI/ML, MERN development and embedded systems internship experiences.
 
-<a href="https://leetcode.com/u/Muhil-Amuthan-M/">
-<img src="https://img.shields.io/badge/LeetCode-125%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
+*I keep this section focused on verifiable work. Project results, certificates and contribution counts should be linked to evidence as they are published.*
 
-**Primary Language:** Java
+## Problem solving
 
-**Current Focus:**
-- Arrays and Strings
-- Hashing
-- Two Pointers
-- Binary Search
-- Stack and Queue
-- Problem-Solving Patterns
+<a href="https://leetcode.com/u/Muhil-Amuthan-M/"><img src="https://img.shields.io/badge/LeetCode-125%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="125 plus LeetCode problems"/></a>
+<a href="https://github.com/muhil-amuthan/Leetcode-DSA-Java"><img src="https://img.shields.io/badge/Java-DSA%20Repository-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java DSA repository"/></a>
 
----
+**Current practice areas:** Arrays · Strings · Hashing · Two Pointers · Binary Search · Stack · Queue · Linked Lists
 
-## 📊 GitHub Statistics
+## GitHub activity
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhil-amuthan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhil-amuthan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=muhil-amuthan&theme=tokyonight&hide_border=true" />
-
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhil-amuthan&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=38BDF8&icon_color=8B5CF6" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhil-amuthan&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8" alt="Top languages"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=muhil-amuthan&theme=transparent&hide_border=true&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
 </div>
 
----
+## Currently learning
 
-## 🌱 Currently Learning
+- Machine learning workflows: data preparation, regression, classification and model evaluation.
+- Deep learning foundations and practical model implementation.
+- SQL, database design and backend engineering.
+- Embedded intelligence, IoT communication and Edge AI.
+- Java DSA and technical interview problem solving.
 
-- 🤖 Advanced Machine Learning and Model Evaluation
-- 🧠 Federated Learning and Deep Learning
-- 🌐 Backend Engineering with Spring Boot and FastAPI
-- 🗄️ SQL, Database Design and Query Optimization
-- ⚡ Edge AI and Embedded Intelligence
-- 💻 Java DSA and Interview Problem Solving
+## Connect
 
----
+I'm interested in meaningful engineering projects, AI/ML internships, open-source collaboration and opportunities to learn from strong engineering teams.
 
-## 🎯 What I'm Looking For
-
-- AI/ML Engineering Internships
-- Software Development Internships
-- Full-Stack Development Opportunities
-- Research and Development Projects
-- Hackathons and Technical Collaborations
-
----
+<p align="center">
+<a href="https://linkedin.com/in/muhil-amuthan-m">LinkedIn</a> ·
+<a href="https://muhil-dev.vercel.app">Portfolio</a> ·
+<a href="https://leetcode.com/u/Muhil-Amuthan-M/">LeetCode</a> ·
+<a href="https://github.com/muhil-amuthan">GitHub</a>
+</p>
 
 <div align="center">
-
-### 🤝 Let's Connect & Build Something Innovative!
-
-**Learn Continuously. Build Boldly. Solve Real-World Problems.**
-
-<a href="https://linkedin.com/in/muhil-amuthan-m">LinkedIn</a> •
-<a href="https://muhil-dev.vercel.app">Portfolio</a> •
-<a href="mailto:">Email</a> •
-<a href="https://github.com/muhil-amuthan">GitHub</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00F5FF&height=100&section=footer" width="100%" />
-
+**Learn deeply. Build responsibly. Engineer what matters.**
 </div>
