@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="38" viewBox="0 0 1200 38" role="img" aria-label="Cyan and violet section divider">
+<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 19H1200" stroke="url(#line)" stroke-width="2"/>
+<circle cx="600" cy="19" r="5" fill="#8b5cf6"/><circle cx="580" cy="19" r="2" fill="#38bdf8"/><circle cx="620" cy="19" r="2" fill="#38bdf8"/>
+</svg>
