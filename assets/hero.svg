@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Muhil Amuthan — ECE and AI/ML Engineer</title>
+<desc id="desc">A dark technical banner with cyan and violet gradients, circuit-inspired traces, and the words Engineering intelligence across hardware and software.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#101b35"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8ab4d8" stroke-opacity=".08"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".6">
+<path d="M0 65H140L175 100H260M0 230H115L155 190H235M1200 60H1080L1040 100H960M1200 240H1080L1040 205H970"/>
+<path d="M80 0V38L110 68M1120 0V40L1090 70M80 300V260L120 220M1120 300V260L1080 220"/>
+</g>
+<g fill="#38bdf8" filter="url(#glow)"><circle cx="260" cy="100" r="4"/><circle cx="235" cy="190" r="4"/><circle cx="960" cy="100" r="4"/><circle cx="970" cy="205" r="4"/></g>
+<g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<text x="600" y="105" fill="#9bdcfb" font-size="18" letter-spacing="6">ECE  ×  ARTIFICIAL INTELLIGENCE</text>
+<text x="600" y="165" fill="#f8fafc" font-size="48" font-weight="700">MUHIL AMUTHAN M</text>
+<text x="600" y="205" fill="url(#accent)" font-size="25" font-weight="600">ECE + AI/ML ENGINEER</text>
+<text x="600" y="246" fill="#a8b7cc" font-size="16" letter-spacing="1.5">Engineering intelligence across hardware and software</text>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#6ca9d5" stroke-opacity=".28"/>
+</svg>
