@@ -1,5 +1,14 @@
 <div align="center">
 
+> **In one minute:** This is Muhil Amuthan's GitHub profile README: an introduction to my ECE + AI/ML interests, selected engineering projects, technical toolkit and learning journey.
+>
+> **Who this is for:** Recruiters, collaborators, fellow developers and anyone exploring my work.
+>
+> **Quick start:** Use the selected-project links to open individual repositories, or visit my portfolio and coding profiles.
+>
+> **Explore:** Use the sections below to understand the project before opening the code or following the setup steps.
+
+
 <img src="https://raw.githubusercontent.com/muhil-amuthan/muhil-amuthan/main/assets/hero.svg" width="100%" alt="Muhil Amuthan — ECE + AI/ML Engineer"/>
 
 ### Building at the intersection of electronics, intelligence and software.
