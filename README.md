@@ -79,7 +79,7 @@ More projects: [Explore all repositories →](https://github.com/muhil-amuthan?t
 ## Engineering highlights
 
 - 🏅 **Hackathons:** Internal Hackathon 2026 — Rank 7.
-- 🧩 **Problem solving:** 125+ LeetCode problems solved; Java is my primary DSA language.
+- 🧩 **Problem solving:** 130+ LeetCode problems solved; Java is my primary DSA language.
 - 📚 **Learning:** NPTEL Analog Circuits, AWS GenAI Fundamentals, Infosys Deep Learning & GenAI, Cisco IoT and other technical learning programs.
 - 🔬 **Project experience:** AI/ML, MERN development and embedded systems internship experiences.
 
@@ -87,18 +87,24 @@ More projects: [Explore all repositories →](https://github.com/muhil-amuthan?t
 
 ## Problem solving
 
-<a href="https://leetcode.com/u/Muhil-Amuthan-M/"><img src="https://img.shields.io/badge/LeetCode-125%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="125 plus LeetCode problems"/></a>
+<a href="https://leetcode.com/u/Muhil-Amuthan-M/"><img src="https://img.shields.io/badge/LeetCode-130%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="125 plus LeetCode problems"/></a>
 <a href="https://github.com/muhil-amuthan/Leetcode-DSA-Java"><img src="https://img.shields.io/badge/Java-DSA%20Repository-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java DSA repository"/></a>
 
 **Current practice areas:** Arrays · Strings · Hashing · Two Pointers · Binary Search · Stack · Queue · Linked Lists
 
-## GitHub activity
+## Live GitHub activity
+
+<!-- PROFILE-ACTIVITY:START -->
+_Activity metrics are refreshed automatically every day by GitHub Actions._
+<!-- PROFILE-ACTIVITY:END -->
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhil-amuthan&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=38BDF8&icon_color=8B5CF6" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhil-amuthan&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=38BDF8&icon_color=8B5CF6&include_all_commits=true" alt="Live GitHub statistics"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhil-amuthan&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8" alt="Top languages"/>
-<img width="95%" src="https://streak-stats.demolab.com?user=muhil-amuthan&theme=transparent&hide_border=true&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=muhil-amuthan&theme=transparent&hide_border=true&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8" alt="Live GitHub contribution streak"/>
 </div>
+
+> **Streak note:** The streak card reflects contributions GitHub recognizes. Automated README refreshes do not create genuine coding activity or preserve a streak; make a real commit, pull request, issue, or other qualifying contribution to keep it going.
 
 ## Currently learning
 
