@@ -63,12 +63,13 @@ I'm an Electronics and Communication Engineering undergraduate with a Minor in C
 
 ## Selected engineering projects
 
-| Project | What it explores | Stack |
-|---|---|---|
-| [CarbonWise](https://github.com/muhil-amuthan/CarbonWise) | Carbon intelligence, analytics and optimization across consumer and industrial use cases | Flutter · React · Spring Boot · PostgreSQL · ESP32 |
-| [NetSentry-AI](https://github.com/muhil-amuthan/NetSentry-AI) | AI-assisted network monitoring and alert analysis dashboard | Python · FastAPI |
-| [Mavix](https://github.com/muhil-amuthan/Mavix) | Full-stack social networking application with profiles, posts and interactions | React · Node.js · MongoDB · Firebase |
-| [AI Game Coach](https://github.com/muhil-amuthan/AI-Game-Coach) | AI-assisted gaming support and coaching experience | AI · Web development |
+| Project | What it explores | Stack | Live demo |
+|---|---|---|---|
+| [CarbonWise](https://github.com/muhil-amuthan/CarbonWise) | Carbon intelligence, analytics and optimization across consumer and industrial use cases | Flutter · React · Spring Boot · PostgreSQL · ESP32 | Not publicly deployed |
+| [NetSentry-AI](https://github.com/muhil-amuthan/NetSentry-AI) | AI-assisted network monitoring and alert analysis dashboard | Python · FastAPI | Not publicly deployed |
+| [Mavix](https://github.com/muhil-amuthan/Mavix) | Full-stack social networking application with profiles, posts and interactions | React · Node.js · MongoDB · Firebase | [Open app](https://mavix-muhi.vercel.app) |
+| [AI Game Coach](https://github.com/muhil-amuthan/AI-Game-Coach) | AI-assisted gaming support and coaching experience | AI · Web development | Not publicly deployed |
+| [Food Delivery Time Prediction](https://github.com/muhil-amuthan/Food-Delivery-Time-Prediction) | Machine-learning regression with an interactive prediction interface | Python · Scikit-learn · Streamlit | [Open app](https://food-delivery-time-prediction-0728.streamlit.app/) |
 | Environmental Early Warning System | Sensor-based environmental monitoring and early disaster detection | ESP32-S3 · LoRa · GPS · TinyML |
 | PPE Compliance & Machine Interlock | Worker safety monitoring using identification and wearable compliance signals | ESP32 · RFID · ESP-NOW |
 
